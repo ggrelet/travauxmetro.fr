@@ -44,12 +44,35 @@ def test_ics_parses(line: str) -> None:
     Calendar.from_ical(path.read_bytes())
 
 
-@pytest.mark.parametrize("filename", ["tousmetros.ics", "tousrer.ics", "toustram.ics"])
-def test_all_network_ics_has_events(filename: str) -> None:
-    """Guard against a deploy that drops all events for a network."""
+def _network_travaux_count(snapshot: dict, mode: str) -> int:
+    """Number of TRAVAUX disruptions in the snapshot that touch a line of `mode`."""
+    travaux = {d["id"] for d in snapshot.get("disruptions", []) if d.get("cause") == "TRAVAUX"}
+    ids = {
+        dis_id
+        for line in snapshot.get("lines", [])
+        if line.get("mode") == mode
+        for obj in line.get("impactedObjects", [])
+        for dis_id in obj.get("disruptionIds", [])
+    }
+    return len(ids & travaux)
+
+
+@pytest.mark.parametrize(
+    "filename, mode",
+    [("tousmetros.ics", "Metro"), ("tousrer.ics", "RapidTransit"), ("toustram.ics", "Tramway")],
+)
+def test_all_network_ics_has_events(snapshot: dict, filename: str, mode: str) -> None:
+    """Guard against a deploy that drops all events for a network.
+
+    A network can legitimately have no planned works (the tram network often
+    does), so an empty calendar only fails when the snapshot has works for it.
+    """
     cal = Calendar.from_ical((PUBLIC / filename).read_bytes())
     events = [c for c in cal.walk() if c.name == "VEVENT"]
-    assert events, f"{filename} has zero VEVENTs"
+    if events:
+        return
+    n = _network_travaux_count(snapshot, mode)
+    assert n == 0, f"{filename} has zero VEVENTs but snapshot has {n} {mode} travaux"
 
 
 def test_sitemap_has_today() -> None:
