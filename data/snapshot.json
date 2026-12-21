@@ -1,19 +1,59 @@
 {
-  "fetched_at": "2026-12-20T10:28:42.311447+00:00",
+  "fetched_at": "2026-12-21T12:25:00.517698+00:00",
   "lines": [
     {
-      "id": "line:IDFM:C01371",
-      "name": "1",
-      "shortName": "1",
+      "id": "line:IDFM:C01374",
+      "name": "4",
+      "shortName": "4",
       "mode": "Metro",
       "networkId": "network:IDFM:Operator_100",
       "impactedObjects": [
         {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:22089",
-          "name": "Bastille",
+          "type": "line",
+          "id": "line:IDFM:C01374",
+          "name": "4",
           "disruptionIds": [
-            "02d21ea7-7327-4eeb-af21-6a363ff0b7c3"
+            "19222419-5abd-4960-9468-2f4a208fdabd"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:22141",
+          "name": "Porte de Clignancourt",
+          "disruptionIds": [
+            "19222419-5abd-4960-9468-2f4a208fdabd"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:22152",
+          "name": "Château Rouge",
+          "disruptionIds": [
+            "19222419-5abd-4960-9468-2f4a208fdabd"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:463310",
+          "name": "Simplon",
+          "disruptionIds": [
+            "19222419-5abd-4960-9468-2f4a208fdabd"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:463093",
+          "name": "Barbès - Rochechouart",
+          "disruptionIds": [
+            "19222419-5abd-4960-9468-2f4a208fdabd"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:22132",
+          "name": "Marcadet - Poissonniers",
+          "disruptionIds": [
+            "19222419-5abd-4960-9468-2f4a208fdabd"
           ]
         }
       ]
@@ -44,23 +84,6 @@
       ]
     },
     {
-      "id": "line:IDFM:C01380",
-      "name": "10",
-      "shortName": "10",
-      "mode": "Metro",
-      "networkId": "network:IDFM:Operator_100",
-      "impactedObjects": [
-        {
-          "type": "line",
-          "id": "line:IDFM:C01380",
-          "name": "10",
-          "disruptionIds": [
-            "92bf9a13-6e99-4994-89a4-3661d001ff5e"
-          ]
-        }
-      ]
-    },
-    {
       "id": "line:IDFM:C01382",
       "name": "12",
       "shortName": "12",
@@ -72,13 +95,13 @@
           "id": "line:IDFM:C01382",
           "name": "12",
           "disruptionIds": [
+            "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
             "b227b50a-eeef-4534-ba1e-6e2045c2aae0",
             "d1b3dc7f-0fc4-45c5-b5d0-2ed6fe3381c3",
-            "649e73ca-e517-49d3-ae6c-624035904fb3",
             "ddf4a876-9711-4d46-93e9-c6c728e1d1ca",
-            "9a9fa7ff-7b20-4ced-a292-2b5c21f5103c",
-            "264a8ee2-23e4-457e-87f5-711c63e9441b",
-            "125258c2-e8c8-4924-83d0-770cf776b449"
+            "649e73ca-e517-49d3-ae6c-624035904fb3",
+            "125258c2-e8c8-4924-83d0-770cf776b449",
+            "264a8ee2-23e4-457e-87f5-711c63e9441b"
           ]
         }
       ]
@@ -95,40 +118,33 @@
           "id": "line:IDFM:C01383",
           "name": "13",
           "disruptionIds": [
-            "c358c328-73fb-4e75-9b0a-16b9058b1a91",
-            "d07dea7e-abc0-4c46-b3b3-476f69c9d3e2",
             "b612395b-43b2-48e9-853c-b53482eca734",
-            "b8a60ab2-7820-4d14-8e87-4ffa77cbbbea",
-            "c6646f7e-9ad8-43e2-bc98-da5369e95dc6",
+            "d07dea7e-abc0-4c46-b3b3-476f69c9d3e2",
             "534a7aa5-1bae-4bbb-8eca-deb2ff5f77ba",
-            "a4f5a4d8-d892-454f-9948-a5da28237e0e",
+            "b8a60ab2-7820-4d14-8e87-4ffa77cbbbea",
             "86bdd6f2-18e4-458f-a87f-ba8c84604def",
             "b3a9592b-726d-45bf-9694-8af47be92986",
-            "c03372e1-0b7a-409e-b25c-90a6b16ffcca"
+            "c6646f7e-9ad8-43e2-bc98-da5369e95dc6",
+            "c03372e1-0b7a-409e-b25c-90a6b16ffcca",
+            "a4f5a4d8-d892-454f-9948-a5da28237e0e",
+            "c358c328-73fb-4e75-9b0a-16b9058b1a91"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "line:IDFM:C01389",
+      "name": "T1",
+      "shortName": "T1",
+      "mode": "Tramway",
+      "networkId": "network:IDFM:Operator_100",
+      "impactedObjects": [
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:474397",
-          "name": "Miromesnil",
+          "id": "stop_point:IDFM:24425",
+          "name": "Hôtel de Ville de Bobigny",
           "disruptionIds": [
-            "859d1542-9718-4d50-b6dc-c83050f8ea0e"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:22242",
-          "name": "Saint-Denis - Université",
-          "disruptionIds": [
-            "c4890a29-1fd6-4fa5-9366-e294620e2f79"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:22237",
-          "name": "Châtillon - Montrouge",
-          "disruptionIds": [
-            "616a91ba-a927-4d1d-950f-5ad9760125eb"
+            "597ccba4-9c0f-43c1-b78a-f31d134335b9"
           ]
         }
       ]
@@ -145,8 +161,8 @@
           "id": "line:IDFM:C01390",
           "name": "T2",
           "disruptionIds": [
-            "4fe7377f-24a4-44c3-a649-24338bfa8ac1",
             "11856372-7805-4680-9610-7390f567b659",
+            "4fe7377f-24a4-44c3-a649-24338bfa8ac1",
             "a570f6b0-af6c-4f85-affb-5ee7f66d5b3b"
           ]
         }
@@ -164,7 +180,7 @@
           "id": "line:IDFM:C02529",
           "name": "T12",
           "disruptionIds": [
-            "2c4bd275-38ec-4d88-9a0f-48b20a6970b0",
+            "9139bbc2-fbc7-4fca-905b-47541efffaee",
             "95bafab1-cc58-44d4-a172-33a45c3c0f2b"
           ]
         }
@@ -199,16 +215,8 @@
           "id": "line:IDFM:C01742",
           "name": "A",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9",
-            "7e21cd8e-ae7f-4cda-80f5-aa3c5b6293b4"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43104",
-          "name": "Cergy le Haut",
-          "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "7e21cd8e-ae7f-4cda-80f5-aa3c5b6293b4",
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
@@ -216,31 +224,7 @@
           "id": "stop_point:IDFM:monomodalStopPlace:473109",
           "name": "Maisons-Laffitte",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47879",
-          "name": "Neuville - Université",
-          "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43082",
-          "name": "Houilles - Carrières-sur-Seine",
-          "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47915",
-          "name": "Achères Grand Cormier",
-          "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
@@ -248,23 +232,15 @@
           "id": "stop_point:IDFM:monomodalStopPlace:46647",
           "name": "Achères Ville",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43169",
-          "name": "Nanterre - Préfecture",
+          "id": "stop_point:IDFM:monomodalStopPlace:43104",
+          "name": "Cergy le Haut",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43114",
-          "name": "Conflans Fin d'Oise",
-          "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
@@ -272,15 +248,31 @@
           "id": "stop_point:IDFM:monomodalStopPlace:47897",
           "name": "Cergy Saint-Christophe",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43191",
-          "name": "Sartrouville",
+          "id": "stop_point:IDFM:monomodalStopPlace:43082",
+          "name": "Houilles - Carrières-sur-Seine",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47915",
+          "name": "Achères Grand Cormier",
+          "disruptionIds": [
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43114",
+          "name": "Conflans Fin d'Oise",
+          "disruptionIds": [
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
@@ -288,7 +280,23 @@
           "id": "stop_point:IDFM:monomodalStopPlace:44559",
           "name": "Cergy Préfecture",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43169",
+          "name": "Nanterre - Préfecture",
+          "disruptionIds": [
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47879",
+          "name": "Neuville - Université",
+          "disruptionIds": [
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         },
         {
@@ -296,7 +304,15 @@
           "id": "stop_point:IDFM:monomodalStopPlace:47874",
           "name": "Poissy",
           "disruptionIds": [
-            "a77d65d8-6f4d-47bc-9186-9f6d567cb1b9"
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43191",
+          "name": "Sartrouville",
+          "disruptionIds": [
+            "b2f31b72-8f7d-437e-93c3-397b807afded"
           ]
         }
       ]
@@ -313,272 +329,21 @@
           "id": "line:IDFM:C01743",
           "name": "B",
           "disruptionIds": [
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43067",
-          "name": "Arcueil - Cachan",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43122",
-          "name": "Drancy",
-          "disruptionIds": [
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
             "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43232",
-          "name": "Le Guichet",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43066",
-          "name": "Antony",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58774",
-          "name": "Massy - Palaiseau",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43607",
-          "name": "Laplace",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:473843",
-          "name": "Cité Universitaire",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43164",
-          "name": "Mitry - Claye",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
             "4aa780ea-d3d3-433e-ad63-68a61ce44714"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:44500",
-          "name": "Port Royal",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43097",
-          "name": "Bourg-la-Reine",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43124",
-          "name": "Fontaine Michalon",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43194",
-          "name": "Sevran - Livry",
+          "id": "stop_point:IDFM:monomodalStopPlace:43193",
+          "name": "Sevran - Beaudottes",
           "disruptionIds": [
             "4aa780ea-d3d3-433e-ad63-68a61ce44714",
             "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47878",
-          "name": "Parc des Expositions",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:462398",
-          "name": "Aéroport CDG 1 (Terminal 3) - RER",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:473364",
-          "name": "Aéroport Charles de Gaulle 2 (Terminal 2)",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:473890",
-          "name": "Denfert-Rochereau",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:44493",
-          "name": "Bagneux",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45102",
-          "name": "Châtelet - Les Halles",
-          "disruptionIds": [
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43071",
-          "name": "Aulnay-sous-Bois",
-          "disruptionIds": [
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46725",
-          "name": "Villeparisis - Mitry-le-Neuf",
-          "disruptionIds": [
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:462394",
-          "name": "Gare du Nord",
-          "disruptionIds": [
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:474069",
-          "name": "Lozère",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45877",
-          "name": "Gentilly",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43086",
-          "name": "Orsay - Ville",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43833",
-          "name": "Luxembourg",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47009",
-          "name": "Palaiseau",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46007",
-          "name": "La Croix de Berny",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43175",
-          "name": "Palaiseau - Villebon",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:44877",
-          "name": "Saint-Michel Notre-Dame",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
           ]
         },
         {
@@ -586,10 +351,59 @@
           "id": "stop_point:IDFM:monomodalStopPlace:46163",
           "name": "Le Blanc-Mesnil",
           "disruptionIds": [
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:473364",
+          "name": "Aéroport Charles de Gaulle 2 (Terminal 2)",
+          "disruptionIds": [
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47940",
+          "name": "Massy - Verrières",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:462394",
+          "name": "Gare du Nord",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
             "fe668353-1b21-4d5e-961a-83d256bf8f33",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47878",
+          "name": "Parc des Expositions",
+          "disruptionIds": [
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
             "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43124",
+          "name": "Fontaine Michalon",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
           ]
         },
         {
@@ -597,20 +411,58 @@
           "id": "stop_point:IDFM:monomodalStopPlace:46222",
           "name": "Vert-Galant",
           "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33"
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43140",
-          "name": "La Courneuve - Aubervilliers",
+          "id": "stop_point:IDFM:monomodalStopPlace:43164",
+          "name": "Mitry - Claye",
           "disruptionIds": [
             "4aa780ea-d3d3-433e-ad63-68a61ce44714",
             "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:58793",
+          "name": "Villepinte",
+          "disruptionIds": [
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47009",
+          "name": "Palaiseau",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43066",
+          "name": "Antony",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43194",
+          "name": "Sevran - Livry",
+          "disruptionIds": [
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
           ]
         },
@@ -621,46 +473,19 @@
           "disruptionIds": [
             "4aa780ea-d3d3-433e-ad63-68a61ce44714",
             "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43122",
+          "name": "Drancy",
+          "disruptionIds": [
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43193",
-          "name": "Sevran - Beaudottes",
-          "disruptionIds": [
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58793",
-          "name": "Villepinte",
-          "disruptionIds": [
-            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47940",
-          "name": "Massy - Verrières",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43177",
-          "name": "Parc de Sceaux",
-          "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
           ]
         },
         {
@@ -668,10 +493,56 @@
           "id": "stop_point:IDFM:monomodalStopPlace:43231",
           "name": "Le Bourget",
           "disruptionIds": [
-            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
             "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-            "fe668353-1b21-4d5e-961a-83d256bf8f33"
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43071",
+          "name": "Aulnay-sous-Bois",
+          "disruptionIds": [
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:473843",
+          "name": "Cité Universitaire",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:462398",
+          "name": "Aéroport CDG 1 (Terminal 3) - RER",
+          "disruptionIds": [
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45877",
+          "name": "Gentilly",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:474069",
+          "name": "Lozère",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
           ]
         },
         {
@@ -679,7 +550,152 @@
           "id": "stop_point:IDFM:monomodalStopPlace:43228",
           "name": "Les Baconnets",
           "disruptionIds": [
-            "6b7de15a-fa16-4a11-a657-bc2f56c2b406"
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:473890",
+          "name": "Denfert-Rochereau",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43833",
+          "name": "Luxembourg",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45102",
+          "name": "Châtelet - Les Halles",
+          "disruptionIds": [
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43140",
+          "name": "La Courneuve - Aubervilliers",
+          "disruptionIds": [
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe",
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43607",
+          "name": "Laplace",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46725",
+          "name": "Villeparisis - Mitry-le-Neuf",
+          "disruptionIds": [
+            "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+            "4aa780ea-d3d3-433e-ad63-68a61ce44714",
+            "fe668353-1b21-4d5e-961a-83d256bf8f33",
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:44877",
+          "name": "Saint-Michel Notre-Dame",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:44500",
+          "name": "Port Royal",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43067",
+          "name": "Arcueil - Cachan",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:44493",
+          "name": "Bagneux",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43232",
+          "name": "Le Guichet",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43175",
+          "name": "Palaiseau - Villebon",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:58774",
+          "name": "Massy - Palaiseau",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46007",
+          "name": "La Croix de Berny",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43177",
+          "name": "Parc de Sceaux",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43097",
+          "name": "Bourg-la-Reine",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43086",
+          "name": "Orsay - Ville",
+          "disruptionIds": [
+            "e8a3ac62-e206-4f82-b4e9-0439e8493bbe"
           ]
         }
       ]
@@ -696,231 +712,26 @@
           "id": "line:IDFM:C01727",
           "name": "C",
           "disruptionIds": [
+            "dace2f12-3dc8-405a-adad-a62d42b6a765",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "a5d41d18-931e-4b87-be7c-6ed96dd57e7c",
+            "5abd52b4-bb2e-46ea-9fc2-11a3a562d102",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
             "05d675ed-483b-45c1-a79c-d9622c59fc16",
             "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "dace2f12-3dc8-405a-adad-a62d42b6a765",
-            "a5d41d18-931e-4b87-be7c-6ed96dd57e7c",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "5abd52b4-bb2e-46ea-9fc2-11a3a562d102"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43192",
-          "name": "Savigny-sur-Orge",
-          "disruptionIds": [
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
             "5389b98c-8f41-4c75-9004-4384cf9de6f9",
             "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43202",
-          "name": "Saint-Michel-sur-Orge",
-          "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46395",
-          "name": "Athis-Mons",
-          "disruptionIds": [
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43110",
-          "name": "Choisy-le-Roi",
-          "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46366",
-          "name": "Ivry-sur-Seine",
-          "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43068",
-          "name": "Arpajon",
-          "disruptionIds": [
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43121",
-          "name": "Dourdan",
-          "disruptionIds": [
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45447",
-          "name": "Avenue Henri Martin",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45437",
-          "name": "Avenue Foch",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43166",
-          "name": "Montigny - Beauchamp",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47927",
-          "name": "Gare de Chamarande",
-          "disruptionIds": [
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47898",
-          "name": "Ermont - Eaubonne",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46375",
-          "name": "Vitry-sur-Seine",
-          "disruptionIds": [
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:415093",
-          "name": "Neuilly - Porte Maillot",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43188",
-          "name": "Sainte-Geneviève-des-Bois",
+          "id": "stop_point:IDFM:monomodalStopPlace:43149",
+          "name": "Lardy",
           "disruptionIds": [
             "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
             "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
             "f19f8958-4968-4afe-94cf-8c1566f609a3"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47952",
-          "name": "Saint-Chéron",
-          "disruptionIds": [
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47939",
-          "name": "La Norville - Saint-Germain-lès-Arpajon",
-          "disruptionIds": [
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43227",
-          "name": "Les Ardoines",
-          "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47905",
-          "name": "Bouray",
-          "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43081",
-          "name": "Étréchy",
-          "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43203",
-          "name": "Saint-Ouen",
-          "disruptionIds": [
-            "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
         },
         {
@@ -933,49 +744,94 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43072",
-          "name": "Gare d'Austerlitz",
-          "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7"
-          ]
-        },
-        {
-          "type": "stop_point",
           "id": "stop_point:IDFM:monomodalStopPlace:43080",
           "name": "Étampes",
           "disruptionIds": [
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
             "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+            "c92c46ab-d93b-440b-b5ea-78464a404f76"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43149",
-          "name": "Lardy",
-          "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43230",
-          "name": "Les Grésillons",
+          "id": "stop_point:IDFM:monomodalStopPlace:415093",
+          "name": "Neuilly - Porte Maillot",
           "disruptionIds": [
             "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43077",
-          "name": "Épinay-sur-Seine",
+          "id": "stop_point:IDFM:monomodalStopPlace:45447",
+          "name": "Avenue Henri Martin",
+          "disruptionIds": [
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43159",
+          "name": "Marolles-en-Hurepoix",
+          "disruptionIds": [
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43188",
+          "name": "Sainte-Geneviève-des-Bois",
+          "disruptionIds": [
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43202",
+          "name": "Saint-Michel-sur-Orge",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46387",
+          "name": "Ablon",
+          "disruptionIds": [
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46307",
+          "name": "Villeneuve-le-Roi",
+          "disruptionIds": [
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43230",
+          "name": "Les Grésillons",
           "disruptionIds": [
             "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
@@ -991,14 +847,81 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43098",
-          "name": "Brétigny",
+          "id": "stop_point:IDFM:monomodalStopPlace:43076",
+          "name": "Épinay-sur-Orge",
           "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
             "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
             "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76"
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43201",
+          "name": "Saint-Gratien",
+          "disruptionIds": [
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46395",
+          "name": "Athis-Mons",
+          "disruptionIds": [
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46366",
+          "name": "Ivry-sur-Seine",
+          "disruptionIds": [
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47927",
+          "name": "Gare de Chamarande",
+          "disruptionIds": [
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43227",
+          "name": "Les Ardoines",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43081",
+          "name": "Étréchy",
+          "disruptionIds": [
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3"
           ]
         },
         {
@@ -1011,33 +934,8 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46387",
-          "name": "Ablon",
-          "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43076",
-          "name": "Épinay-sur-Orge",
-          "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47950",
-          "name": "Sermaise",
+          "id": "stop_point:IDFM:monomodalStopPlace:415484",
+          "name": "Égly",
           "disruptionIds": [
             "5389b98c-8f41-4c75-9004-4384cf9de6f9",
             "7cb24c33-f474-4c80-8706-e78605f95e9d"
@@ -1045,17 +943,28 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43099",
-          "name": "Breuillet Village",
+          "id": "stop_point:IDFM:monomodalStopPlace:43203",
+          "name": "Saint-Ouen",
           "disruptionIds": [
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d"
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43126",
-          "name": "Franconville - Le Plessis-Bouchard",
+          "id": "stop_point:IDFM:monomodalStopPlace:43192",
+          "name": "Savigny-sur-Orge",
+          "disruptionIds": [
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47898",
+          "name": "Ermont - Eaubonne",
           "disruptionIds": [
             "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
@@ -1070,38 +979,151 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45739",
-          "name": "Juvisy",
+          "id": "stop_point:IDFM:monomodalStopPlace:43072",
+          "name": "Gare d'Austerlitz",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43126",
+          "name": "Franconville - Le Plessis-Bouchard",
+          "disruptionIds": [
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43098",
+          "name": "Brétigny",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43110",
+          "name": "Choisy-le-Roi",
           "disruptionIds": [
             "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
             "7cb24c33-f474-4c80-8706-e78605f95e9d",
             "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43166",
+          "name": "Montigny - Beauchamp",
+          "disruptionIds": [
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47905",
+          "name": "Bouray",
+          "disruptionIds": [
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46375",
+          "name": "Vitry-sur-Seine",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47950",
+          "name": "Sermaise",
+          "disruptionIds": [
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47115",
+          "name": "Saint-Martin d'Étampes",
+          "disruptionIds": [
             "c92c46ab-d93b-440b-b5ea-78464a404f76",
             "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47939",
+          "name": "La Norville - Saint-Germain-lès-Arpajon",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45301",
+          "name": "Bibliothèque François Mitterrand",
+          "disruptionIds": [
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+            "c92c46ab-d93b-440b-b5ea-78464a404f76",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
             "0b72cc8e-21d3-4a4c-a1da-af41252826f7"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43159",
-          "name": "Marolles-en-Hurepoix",
+          "id": "stop_point:IDFM:monomodalStopPlace:45739",
+          "name": "Juvisy",
           "disruptionIds": [
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
             "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3"
+            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
+            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+            "f19f8958-4968-4afe-94cf-8c1566f609a3",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46307",
-          "name": "Villeneuve-le-Roi",
+          "id": "stop_point:IDFM:monomodalStopPlace:47952",
+          "name": "Saint-Chéron",
+          "disruptionIds": [
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43099",
+          "name": "Breuillet Village",
           "disruptionIds": [
             "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3"
+            "7cb24c33-f474-4c80-8706-e78605f95e9d"
           ]
         },
         {
@@ -1114,42 +1136,36 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43201",
-          "name": "Saint-Gratien",
+          "id": "stop_point:IDFM:monomodalStopPlace:43068",
+          "name": "Arpajon",
+          "disruptionIds": [
+            "7cb24c33-f474-4c80-8706-e78605f95e9d",
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45437",
+          "name": "Avenue Foch",
           "disruptionIds": [
             "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47115",
-          "name": "Saint-Martin d'Étampes",
+          "id": "stop_point:IDFM:monomodalStopPlace:43077",
+          "name": "Épinay-sur-Seine",
           "disruptionIds": [
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
+            "05d675ed-483b-45c1-a79c-d9622c59fc16"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45301",
-          "name": "Bibliothèque François Mitterrand",
+          "id": "stop_point:IDFM:monomodalStopPlace:43121",
+          "name": "Dourdan",
           "disruptionIds": [
-            "c92c46ab-d93b-440b-b5ea-78464a404f76",
-            "f19f8958-4968-4afe-94cf-8c1566f609a3",
-            "0b72cc8e-21d3-4a4c-a1da-af41252826f7",
             "7cb24c33-f474-4c80-8706-e78605f95e9d",
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "19817cc1-532a-44d6-ab8f-cc8ce25dca3f"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:415484",
-          "name": "Égly",
-          "disruptionIds": [
-            "5389b98c-8f41-4c75-9004-4384cf9de6f9",
-            "7cb24c33-f474-4c80-8706-e78605f95e9d"
+            "5389b98c-8f41-4c75-9004-4384cf9de6f9"
           ]
         }
       ]
@@ -1166,21 +1182,21 @@
           "id": "line:IDFM:C01728",
           "name": "D",
           "disruptionIds": [
+            "7f699032-b200-4f70-9d83-09b45b9786c4",
             "12503f99-fbdc-42b3-b0d1-bc00caae9e76",
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
             "e74fd547-8b98-46de-b9b7-85063fbfa7ae",
             "5d57e419-56cd-421e-bdf6-1c8269ec7f4f",
-            "cad9bf2c-f86e-4ab2-b606-27cffeb305c3",
             "3a074a1f-beaa-436b-83fe-c194b7469c01",
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
-            "7f699032-b200-4f70-9d83-09b45b9786c4"
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
+            "cad9bf2c-f86e-4ab2-b606-27cffeb305c3",
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:462394",
-          "name": "Gare du Nord",
+          "id": "stop_point:IDFM:monomodalStopPlace:47958",
+          "name": "Survilliers - Fosses",
           "disruptionIds": [
             "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
@@ -1191,22 +1207,14 @@
           "id": "stop_point:IDFM:monomodalStopPlace:43179",
           "name": "Pierrefitte - Stains",
           "disruptionIds": [
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:470195",
-          "name": "Gare de Lyon",
-          "disruptionIds": [
-            "3a074a1f-beaa-436b-83fe-c194b7469c01"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:44628",
-          "name": "Louvres",
+          "id": "stop_point:IDFM:monomodalStopPlace:47968",
+          "name": "Les Noues",
           "disruptionIds": [
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
             "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
@@ -1214,8 +1222,17 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43251",
-          "name": "Garges - Sarcelles",
+          "id": "stop_point:IDFM:monomodalStopPlace:464040",
+          "name": "Le Vert de Maisons",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01",
+            "5d57e419-56cd-421e-bdf6-1c8269ec7f4f"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:411428",
+          "name": "Chantilly - Gouvieux",
           "disruptionIds": [
             "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
@@ -1223,28 +1240,11 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43222",
-          "name": "Villiers-le-Bel - Gonesse - Arnouville",
+          "id": "stop_point:IDFM:monomodalStopPlace:47665",
+          "name": "Savigny-le-Temple - Nandy",
           "disruptionIds": [
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47924",
-          "name": "Boussy-Saint-Antoine",
-          "disruptionIds": [
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
             "3a074a1f-beaa-436b-83fe-c194b7469c01"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45784",
-          "name": "Le Mée",
-          "disruptionIds": [
-            "3a074a1f-beaa-436b-83fe-c194b7469c01",
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
           ]
         },
         {
@@ -1258,20 +1258,62 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:411440",
-          "name": "Creil",
+          "id": "stop_point:IDFM:monomodalStopPlace:43204",
+          "name": "Stade de France Saint-Denis",
           "disruptionIds": [
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43204",
-          "name": "Stade de France Saint-Denis",
+          "id": "stop_point:IDFM:monomodalStopPlace:45771",
+          "name": "Combs-la-Ville - Quincy",
           "disruptionIds": [
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
+            "3a074a1f-beaa-436b-83fe-c194b7469c01",
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45784",
+          "name": "Le Mée",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01",
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:45067",
+          "name": "Villeneuve-Saint-Georges",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47684",
+          "name": "Montgeron - Crosne",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47924",
+          "name": "Boussy-Saint-Antoine",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47909",
+          "name": "Melun",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01",
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
           ]
         },
         {
@@ -1285,8 +1327,8 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47958",
-          "name": "Survilliers - Fosses",
+          "id": "stop_point:IDFM:monomodalStopPlace:44628",
+          "name": "Louvres",
           "disruptionIds": [
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
             "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
@@ -1294,8 +1336,8 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47968",
-          "name": "Les Noues",
+          "id": "stop_point:IDFM:monomodalStopPlace:411440",
+          "name": "Creil",
           "disruptionIds": [
             "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
             "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
@@ -1312,46 +1354,64 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45771",
-          "name": "Combs-la-Ville - Quincy",
+          "id": "stop_point:IDFM:monomodalStopPlace:58873",
+          "name": "Brunoy",
+          "disruptionIds": [
+            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43251",
+          "name": "Garges - Sarcelles",
+          "disruptionIds": [
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43222",
+          "name": "Villiers-le-Bel - Gonesse - Arnouville",
+          "disruptionIds": [
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:462394",
+          "name": "Gare du Nord",
+          "disruptionIds": [
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43154",
+          "name": "Maisons-Alfort - Alfortville",
           "disruptionIds": [
             "3a074a1f-beaa-436b-83fe-c194b7469c01",
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
+            "5d57e419-56cd-421e-bdf6-1c8269ec7f4f"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47665",
-          "name": "Savigny-le-Temple - Nandy",
+          "id": "stop_point:IDFM:monomodalStopPlace:47876",
+          "name": "Goussainville",
           "disruptionIds": [
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
-            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:42516",
-          "name": "Cesson",
+          "id": "stop_point:IDFM:monomodalStopPlace:412743",
+          "name": "Saint-Denis",
           "disruptionIds": [
-            "3a074a1f-beaa-436b-83fe-c194b7469c01",
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43226",
-          "name": "Yerres",
-          "disruptionIds": [
-            "3a074a1f-beaa-436b-83fe-c194b7469c01"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:464040",
-          "name": "Le Vert de Maisons",
-          "disruptionIds": [
-            "5d57e419-56cd-421e-bdf6-1c8269ec7f4f",
-            "3a074a1f-beaa-436b-83fe-c194b7469c01"
+            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
+            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
           ]
         },
         {
@@ -1365,8 +1425,8 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47909",
-          "name": "Melun",
+          "id": "stop_point:IDFM:monomodalStopPlace:47669",
+          "name": "Lieusaint - Moissy",
           "disruptionIds": [
             "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
             "3a074a1f-beaa-436b-83fe-c194b7469c01"
@@ -1374,71 +1434,27 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43154",
-          "name": "Maisons-Alfort - Alfortville",
-          "disruptionIds": [
-            "5d57e419-56cd-421e-bdf6-1c8269ec7f4f",
-            "3a074a1f-beaa-436b-83fe-c194b7469c01"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:412743",
-          "name": "Saint-Denis",
-          "disruptionIds": [
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47684",
-          "name": "Montgeron - Crosne",
+          "id": "stop_point:IDFM:monomodalStopPlace:43226",
+          "name": "Yerres",
           "disruptionIds": [
             "3a074a1f-beaa-436b-83fe-c194b7469c01"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:45067",
-          "name": "Villeneuve-Saint-Georges",
+          "id": "stop_point:IDFM:monomodalStopPlace:42516",
+          "name": "Cesson",
           "disruptionIds": [
+            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad",
             "3a074a1f-beaa-436b-83fe-c194b7469c01"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47876",
-          "name": "Goussainville",
-          "disruptionIds": [
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58873",
-          "name": "Brunoy",
+          "id": "stop_point:IDFM:monomodalStopPlace:470195",
+          "name": "Gare de Lyon",
           "disruptionIds": [
             "3a074a1f-beaa-436b-83fe-c194b7469c01"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47669",
-          "name": "Lieusaint - Moissy",
-          "disruptionIds": [
-            "3a074a1f-beaa-436b-83fe-c194b7469c01",
-            "6dda7e22-fcf6-49b5-b11a-36ed07d456ad"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:411428",
-          "name": "Chantilly - Gouvieux",
-          "disruptionIds": [
-            "19a501f6-f3e0-4e63-873a-69fb6cf8af6d",
-            "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a"
           ]
         }
       ]
@@ -1455,81 +1471,28 @@
           "id": "line:IDFM:C01729",
           "name": "E",
           "disruptionIds": [
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
             "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "7b0fce43-d889-4f4d-bf71-025818f37a3f"
+            "7b0fce43-d889-4f4d-bf71-025818f37a3f",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:415093",
-          "name": "Neuilly - Porte Maillot",
+          "id": "stop_point:IDFM:monomodalStopPlace:47877",
+          "name": "Rosny-sous-Bois",
           "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43176",
-          "name": "Pantin",
-          "disruptionIds": [
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:487011",
-          "name": "Nanterre-La-Folie",
-          "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
             "6f332dcf-e17d-46bc-8808-a51e76993216"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58879",
-          "name": "Chelles - Gournay",
-          "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58572",
-          "name": "Magenta",
+          "id": "stop_point:IDFM:monomodalStopPlace:43044",
+          "name": "Gagny",
           "disruptionIds": [
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43208",
-          "name": "Tournan",
-          "disruptionIds": [
-            "6f332dcf-e17d-46bc-8808-a51e76993216"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43131",
-          "name": "Gretz-Armainvilliers",
-          "disruptionIds": [
-            "6f332dcf-e17d-46bc-8808-a51e76993216"
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
           ]
         },
         {
@@ -1537,79 +1500,9 @@
           "id": "stop_point:IDFM:monomodalStopPlace:58718",
           "name": "Haussmann Saint-Lazare",
           "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:58267",
-          "name": "Les Boullereaux Champigny",
-          "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47900",
-          "name": "Val de Fontenay",
-          "disruptionIds": [
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:470549",
-          "name": "La Défense",
-          "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43223",
-          "name": "Villiers-sur-Marne - Le Plessis-Trévise",
-          "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "6f332dcf-e17d-46bc-8808-a51e76993216"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:46552",
-          "name": "Nogent - Le Perreux",
-          "disruptionIds": [
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
             "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:462901",
-          "name": "Ozoir-la-Ferrière",
-          "disruptionIds": [
-            "6f332dcf-e17d-46bc-8808-a51e76993216"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43096",
-          "name": "Bondy",
-          "disruptionIds": [
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69"
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
           ]
         },
         {
@@ -1622,36 +1515,6 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47901",
-          "name": "Le Raincy - Villemomble - Montfermeil",
-          "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43044",
-          "name": "Gagny",
-          "disruptionIds": [
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
-          ]
-        },
-        {
-          "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:43127",
-          "name": "Le Chénay Gagny",
-          "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
-          ]
-        },
-        {
-          "type": "stop_point",
           "id": "stop_point:IDFM:monomodalStopPlace:58288",
           "name": "Les Yvris Noisy-le-Grand",
           "disruptionIds": [
@@ -1660,12 +1523,81 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:44201",
-          "name": "Noisy-le-Sec",
+          "id": "stop_point:IDFM:monomodalStopPlace:42356",
+          "name": "Rosny Bois Perrier",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43176",
+          "name": "Pantin",
           "disruptionIds": [
             "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47900",
+          "name": "Val de Fontenay",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43223",
+          "name": "Villiers-sur-Marne - Le Plessis-Trévise",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:46552",
+          "name": "Nogent - Le Perreux",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43208",
+          "name": "Tournan",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:47901",
+          "name": "Le Raincy - Villemomble - Montfermeil",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43131",
+          "name": "Gretz-Armainvilliers",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43127",
+          "name": "Le Chénay Gagny",
+          "disruptionIds": [
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
           ]
         },
@@ -1679,12 +1611,40 @@
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:47877",
-          "name": "Rosny-sous-Bois",
+          "id": "stop_point:IDFM:monomodalStopPlace:58879",
+          "name": "Chelles - Gournay",
           "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
-            "6f332dcf-e17d-46bc-8808-a51e76993216",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:44201",
+          "name": "Noisy-le-Sec",
+          "disruptionIds": [
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:415093",
+          "name": "Neuilly - Porte Maillot",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:43096",
+          "name": "Bondy",
+          "disruptionIds": [
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
           ]
         },
         {
@@ -1692,20 +1652,56 @@
           "id": "stop_point:IDFM:monomodalStopPlace:58498",
           "name": "Rosa Parks",
           "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
             "6f332dcf-e17d-46bc-8808-a51e76993216",
-            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
-            "85e48a3a-7b14-482c-99b8-8de3f598f5ec"
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
           ]
         },
         {
           "type": "stop_point",
-          "id": "stop_point:IDFM:monomodalStopPlace:42356",
-          "name": "Rosny Bois Perrier",
+          "id": "stop_point:IDFM:monomodalStopPlace:470549",
+          "name": "La Défense",
           "disruptionIds": [
-            "59fa1aeb-fcc5-4e88-bd24-13d10d46bb69",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
             "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
             "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:487011",
+          "name": "Nanterre-La-Folie",
+          "disruptionIds": [
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a",
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:58267",
+          "name": "Les Boullereaux Champigny",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:462901",
+          "name": "Ozoir-la-Ferrière",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216"
+          ]
+        },
+        {
+          "type": "stop_point",
+          "id": "stop_point:IDFM:monomodalStopPlace:58572",
+          "name": "Magenta",
+          "disruptionIds": [
+            "6f332dcf-e17d-46bc-8808-a51e76993216",
+            "85e48a3a-7b14-482c-99b8-8de3f598f5ec",
+            "796e4a32-de2e-45d0-bd9b-f6ec7903867a"
           ]
         }
       ]
@@ -1722,7 +1718,6 @@
           "id": "line:IDFM:C01843",
           "name": "T4",
           "disruptionIds": [
-            "35f64e66-8d2a-49a6-ad73-3a1742ca9691",
             "b4e2258f-6295-4fa2-8404-f628963698f4"
           ]
         },
@@ -2351,10 +2346,6 @@
     {
       "id": "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
       "applicationPeriods": [
-        {
-          "begin": "20261216T000000",
-          "end": "20261216T030000"
-        },
         {
           "begin": "20261217T000000",
           "end": "20261217T030000"
@@ -4160,10 +4151,6 @@
       "id": "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
       "applicationPeriods": [
         {
-          "begin": "20261215T233500",
-          "end": "20261216T030000"
-        },
-        {
           "begin": "20261216T233500",
           "end": "20261217T030000"
         },
@@ -4546,10 +4533,6 @@
     {
       "id": "fe668353-1b21-4d5e-961a-83d256bf8f33",
       "applicationPeriods": [
-        {
-          "begin": "20261215T224500",
-          "end": "20261216T030000"
-        },
         {
           "begin": "20261216T224500",
           "end": "20261217T030000"
